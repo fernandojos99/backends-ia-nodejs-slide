@@ -1,0 +1,485 @@
+{
+  "categorias": {
+    "SERVICIOS_CORTOS_FASE_1_DESCUBRIMIENTO_Y_DIAGNOSTICO": [
+      {
+        "nombre": "BENCHMARK_DE_MERCADO_Y_OPORTUNIDADES",
+        "descripcion": "Analiza competidores, identifica oportunidades y revela qué valora el cliente.",
+        "descripcion_detallada": "Servicio orientado a comparar características, experiencia, propuesta de valor, precios y prácticas relevantes de competidores directos o indirectos. Permite detectar brechas competitivas, oportunidades de diferenciación y referencias accionables para mejorar productos, servicios o modelos de negocio.",
+        "precio_min": 10000,
+        "precio_max": 50000,
+        "modalidades": [
+          {
+            "nombre": "INTELIGENCIA_ARTIFICIAL",
+            "precio": 10000,
+            "descripcion": "Análisis apoyado en herramientas de IA para detectar oportunidades, patrones y referencias competitivas."
+          },
+          {
+            "nombre": "INVESTIGACION",
+            "precio": 25000,
+            "descripcion": "Investigación de mercado y competencia para conocer motivaciones del cliente, tendencias y contexto competitivo."
+          },
+          {
+            "nombre": "MISTERY_SHOPPER",
+            "precio": 50000,
+            "descripcion": "Evaluación de la experiencia del cliente viviendo el servicio desde dentro para detectar fricciones invisibles."
+          }
+        ]
+      },
+      {
+        "nombre": "DIMENSIONAMIENTO_DE_PROBLEMA",
+        "descripcion": "Cuantifica la magnitud del problema mediante investigación, entrevistas y datos.",
+        "descripcion_detallada": "Permite estimar el tamaño, frecuencia, relevancia e impacto económico de un problema antes de invertir en una solución. Utiliza investigación, datos disponibles, aproximaciones cuantitativas y metodologías como Ballpark Figures para definir si la oportunidad tiene suficiente valor.",
+        "precio_min": 25000,
+        "precio_max": 100000,
+        "modalidades": [
+          {
+            "nombre": "INVESTIGACION",
+            "precio": 25000,
+            "descripcion": "Dimensionamiento cuantitativo del problema con investigación y supuestos documentados."
+          },
+          {
+            "nombre": "PROBLEM_SOLUTION_FIT_EVENTO",
+            "precio": 100000,
+            "descripcion": "Validación de problema y diferenciadores mediante interacción directa con usuarios en evento."
+          },
+          {
+            "nombre": "PROBLEM_SOLUTION_FIT_ENCUESTA",
+            "precio": 50000,
+            "descripcion": "Validación del problema mediante encuesta enviada a segmentos objetivo."
+          }
+        ]
+      },
+      {
+        "nombre": "PROTOPERSONA_BUYER_PERSONA",
+        "descripcion": "Define motivaciones, comportamiento y decisiones del cliente.",
+        "descripcion_detallada": "Construye perfiles iniciales o validados de clientes a partir de entrevistas, encuestas, análisis de comportamiento y evidencia cualitativa o cuantitativa. Ayuda a entender necesidades, dolores, motivaciones, criterios de decisión y segmentos prioritarios.",
+        "precio_min": 10000,
+        "precio_max": 100000,
+        "modalidades": [
+          {
+            "nombre": "ENTREVISTAS",
+            "precio": 100000,
+            "descripcion": "Entrevistas profundas para entender problemas, necesidades reales y motivaciones del cliente."
+          },
+          {
+            "nombre": "USUARIOS_SINTETICOS",
+            "precio": 20000,
+            "descripcion": "Uso de perfiles sintéticos para complementar hipótesis cuando la disponibilidad de usuarios reales es limitada."
+          },
+          {
+            "nombre": "ENCUESTAS",
+            "precio": 50000,
+            "descripcion": "Validación cuantitativa de información específica de segmentos."
+          },
+          {
+            "nombre": "WEB_TRAFFIC_ANALYSIS",
+            "precio": 10000,
+            "descripcion": "Análisis de tráfico web para entender comportamientos digitales y señales de interés."
+          },
+          {
+            "nombre": "EVENTO",
+            "precio": 100000,
+            "descripcion": "Levantamiento de información de clientes o usuarios mediante dinámicas presenciales."
+          }
+        ]
+      },
+      {
+        "nombre": "PROBLEM_SOLUTION_FIT",
+        "descripcion": "Identifica problemas reales no atendidos y oportunidades competitivas.",
+        "descripcion_detallada": "Valida si el problema detectado realmente existe, si es relevante para el segmento objetivo y si las soluciones actuales son insuficientes. Sirve para reducir el riesgo de construir productos o servicios sin demanda real.",
+        "precio_min": 50000,
+        "precio_max": 100000,
+        "modalidades": [
+          {
+            "nombre": "ENCUESTA",
+            "precio": 50000,
+            "descripcion": "Obtención de respuestas digitales de personas reales sobre problemas, dolores y soluciones actuales."
+          },
+          {
+            "nombre": "EVENTO",
+            "precio": 100000,
+            "descripcion": "Validación presencial con usuarios para detectar problemas, posibles diferenciadores y oportunidades."
+          },
+          {
+            "nombre": "EVENTO_EXPO",
+            "precio": 100000,
+            "descripcion": "Validación en evento o exposición con levantamiento de insights de usuarios o asistentes."
+          },
+          {
+            "nombre": "ENTREVISTAS",
+            "precio": 80000,
+            "descripcion": "Conversaciones profundas para explorar problemas, motivaciones y soluciones actuales."
+          }
+        ]
+      },
+      {
+        "nombre": "PROPUESTA_DE_VALOR",
+        "descripcion": "Valida diferenciación, deseabilidad y ventajas competitivas.",
+        "descripcion_detallada": "Evalúa si la propuesta de valor es clara, deseable y diferenciada frente a alternativas existentes. Puede incluir análisis de datos, web scraping, pruebas de disposición a pagar o priorización de funcionalidades.",
+        "precio_min": 75000,
+        "precio_max": 100000,
+        "modalidades": [
+          {
+            "nombre": "WEB_SCRAPING",
+            "precio": 75000,
+            "descripcion": "Obtención automatizada de datos de sitios web para alimentar análisis de mercado, competencia o propuesta de valor."
+          },
+          {
+            "nombre": "KANO_EXPO",
+            "precio": 100000,
+            "descripcion": "Priorización de features de acuerdo con su impacto en satisfacción y deseabilidad."
+          },
+          {
+            "nombre": "WILLINGNESS_TO_PAY",
+            "precio": 80000,
+            "descripcion": "Validación de cuánto está dispuesto a pagar el cliente por una propuesta, producto o servicio."
+          }
+        ]
+      },
+      {
+        "nombre": "BEST_CUSTOMER_JOURNEY",
+        "descripcion": "Analiza experiencia del cliente, fricciones y oportunidades UX/UI.",
+        "descripcion_detallada": "Mapea y compara la experiencia del cliente en servicios propios y de competidores. Detecta mejores prácticas, fricciones, pantallas, clics, tiempos, mensajes y oportunidades para construir journeys más eficientes, intuitivos y diferenciados.",
+        "precio_fijo": 100000,
+        "modalidades": [
+          {
+            "nombre": "MISTERY_SHOPPER",
+            "precio": 100000,
+            "descripcion": "Evaluación de la experiencia de cliente desde la perspectiva de usuario para identificar brechas y oportunidades."
+          },
+          {
+            "nombre": "TEST_DIGITAL_UX_UI",
+            "precio": 100000,
+            "descripcion": "Comparativo y rankeo de mejores prácticas digitales de la competencia y propias."
+          },
+          {
+            "nombre": "SESION_DISENO_PROTOTIPO_INTERACTIVO",
+            "precio": 100000,
+            "descripcion": "Sesión para diseñar un prototipo interactivo con base en hallazgos de journey y UX/UI."
+          }
+        ]
+      }
+    ],
+    "SERVICIOS_CORTOS_FASE_2_EXPERIMENTACION_Y_VALIDACION": [
+      {
+        "nombre": "IDEACION_Y_PRIORIZACION",
+        "descripcion": "Genera ideas, prototipa y define estrategias Go-To-Market con enfoque en valor.",
+        "descripcion_detallada": "Servicio enfocado en convertir problemas y oportunidades en ideas accionables. Utiliza dinámicas de facilitación, priorización, colaboración e innovación abierta para definir soluciones con mayor potencial de impacto y viabilidad.",
+        "precio_min": 25000,
+        "precio_max": 100000,
+        "modalidades": [
+          {
+            "nombre": "SESION_DE_IDEACION",
+            "precio": 50000,
+            "descripcion": "Sesión estructurada para generar, ordenar y priorizar ideas de solución."
+          },
+          {
+            "nombre": "CALCULADORA_DE_IDEAS",
+            "precio": 25000,
+            "descripcion": "Herramienta para medir impacto, esfuerzo y retorno antes de invertir."
+          },
+          {
+            "nombre": "INNOVACION_ABIERTA_CON_ESCUELAS",
+            "precio": 100000,
+            "descripcion": "Programa de innovación abierta con universidades o escuelas para idear, prototipar o validar soluciones."
+          },
+          {
+            "nombre": "COLLABORATORY",
+            "precio": 100000,
+            "descripcion": "Sesión de colaboración para crear soluciones innovadoras con empresas o aliados."
+          }
+        ]
+      },
+      {
+        "nombre": "VALIDACION_DE_CANAL",
+        "descripcion": "Evalúa efectividad de canales para conversión.",
+        "descripcion_detallada": "Valida canales de adquisición, comunicación o venta mediante experimentación y análisis de comportamiento. Ayuda a identificar qué canales generan señales reales de interés, interacción y conversión.",
+        "precio_min": 10000,
+        "precio_max": 100000,
+        "modalidades": [
+          {
+            "nombre": "WEB_SCRAPING",
+            "precio": 75000,
+            "descripcion": "Extracción de datos públicos para analizar señales de mercado, competencia o canales."
+          },
+          {
+            "nombre": "EVENTOS_EN_IRIS",
+            "precio": 100000,
+            "descripcion": "Validación de canales de adquisición y comunicación mediante interacción con usuarios en evento."
+          },
+          {
+            "nombre": "WEB_TRAFFIC_ANALYSIS",
+            "precio": 10000,
+            "descripcion": "Análisis del comportamiento de visitantes para descubrir tendencias y mejorar estrategias digitales."
+          }
+        ]
+      },
+      {
+        "nombre": "VALIDACION_DE_COMUNICACION",
+        "descripcion": "Testea mensajes y páginas para optimizar conversión.",
+        "descripcion_detallada": "Evalúa qué mensajes, anuncios, landing pages o llamados a la acción generan mayor interés, claridad y conversión. Permite ajustar comunicación antes de invertir en desarrollo, campañas grandes o lanzamientos.",
+        "precio_fijo": 100000,
+        "modalidades": [
+          {
+            "nombre": "ONLINE_ADS",
+            "precio": 100000,
+            "descripcion": "Experimentación con anuncios para validar propuesta de valor, mensajes clave y llamados a la acción."
+          },
+          {
+            "nombre": "EVENTOS_EN_IRIS",
+            "precio": 100000,
+            "descripcion": "Validación de mensajes y canales con usuarios en evento."
+          },
+          {
+            "nombre": "LANDING_PAGE",
+            "precio": 100000,
+            "descripcion": "Validación de interés y conversión mediante páginas de prueba."
+          }
+        ]
+      },
+      {
+        "nombre": "PROTOTIPO_MINIMO_MARKETEABLE",
+        "descripcion": "Construye prototipos funcionales para pruebas con usuarios.",
+        "descripcion_detallada": "Permite crear y validar prototipos o experiencias mínimas de mercado antes del desarrollo completo. Ayuda a testear deseabilidad, navegación, comunicación y fricciones de una solución con usuarios reales.",
+        "precio_fijo": 100000,
+        "modalidades": [
+          {
+            "nombre": "DISENO_DE_PROTOTIPO_INTERACTIVO",
+            "precio": 100000,
+            "descripcion": "Diseño de prototipo interactivo para validar flujos, pantallas y experiencia antes de construir."
+          },
+          {
+            "nombre": "LANDING_PAGE",
+            "precio": 100000,
+            "descripcion": "Landing page para probar interés, conversión y comunicación de una idea o propuesta."
+          }
+        ]
+      },
+      {
+        "nombre": "ESTRATEGIA_Y_MODELO_DE_ALIANZAS",
+        "descripcion": "Diseña alianzas estratégicas para crecimiento y eficiencia.",
+        "descripcion_detallada": "Ayuda a definir, validar y activar alianzas con empresas, mentores, universidades o actores estratégicos. Busca generar proyectos colaborativos, acceso a talento, validación externa y oportunidades de crecimiento.",
+        "precio_min": 30000,
+        "precio_max": 100000,
+        "modalidades": [
+          {
+            "nombre": "COLLABORATORY",
+            "precio": 100000,
+            "descripcion": "Co-creación de soluciones con aliados mediante colaboración estructurada."
+          },
+          {
+            "nombre": "EVENTOS",
+            "precio": 100000,
+            "descripcion": "Eventos para activar alianzas, networking o colaboración estratégica."
+          },
+          {
+            "nombre": "PITCH_A_MENTORES",
+            "precio": 30000,
+            "descripcion": "Presentación de iniciativas ante mentores para recibir retroalimentación estratégica."
+          }
+        ]
+      },
+      {
+        "nombre": "MODELO_DE_NEGOCIO",
+        "descripcion": "Mapea modelo completo con métricas y análisis cualitativo/cuantitativo.",
+        "descripcion_detallada": "Construye, valida o dimensiona el modelo de negocio considerando monetización, ingresos, costos, oportunidades, riesgos, iniciativas, tendencias y escenarios. Puede usarse para priorizar ideas o sustentar decisiones de inversión.",
+        "precio_min": 25000,
+        "precio_max": 100000,
+        "modalidades": [
+          {
+            "nombre": "CALCULADORA_DE_INICIATIVAS",
+            "precio": 30000,
+            "descripcion": "Traduce iniciativas en números para evaluar impacto, esfuerzo y retorno."
+          },
+          {
+            "nombre": "CASO_DE_NEGOCIO",
+            "precio": 100000,
+            "descripcion": "Mapa integral del modelo de negocio con análisis cualitativo, métricas iniciales y evidencia."
+          },
+          {
+            "nombre": "KILL_YOUR_BUSINESS",
+            "precio": 25000,
+            "descripcion": "Taller para identificar cómo podrían atacar o debilitar el propio negocio y anticipar riesgos."
+          },
+          {
+            "nombre": "TENDENCIAS_DE_TECNOLOGIA_MERCADO_Y_USUARIO",
+            "precio": 25000,
+            "descripcion": "Identificación de tendencias que pueden impactar una industria, mercado o usuario."
+          },
+          {
+            "nombre": "FORESIGHT",
+            "precio": 100000,
+            "descripcion": "Construcción de visión estratégica y escenarios futuros."
+          }
+        ]
+      },
+      {
+        "nombre": "ANALISIS_DE_COMPORTAMIENTO",
+        "descripcion": "Evalúa comportamiento en canales físicos y digitales para optimización.",
+        "descripcion_detallada": "Analiza señales de usuarios en canales digitales, eventos, journeys o puntos de contacto para entender comportamientos, detectar tendencias y mejorar conversión, comunicación o experiencia.",
+        "precio_min": 10000,
+        "precio_max": 100000,
+        "modalidades": [
+          {
+            "nombre": "WEB_TRAFFIC_ANALYSIS",
+            "precio": 10000,
+            "descripcion": "Análisis de comportamiento digital para detectar tendencias, canales y oportunidades."
+          },
+          {
+            "nombre": "EVENTOS_EN_IRIS",
+            "precio": 100000,
+            "descripcion": "Observación y validación de comportamiento mediante interacción con usuarios en evento."
+          },
+          {
+            "nombre": "MISTERY_SHOPPER",
+            "precio": 100000,
+            "descripcion": "Evaluación de experiencia desde la perspectiva del cliente para detectar fricciones."
+          }
+        ]
+      },
+      {
+        "nombre": "CALCULADORA_DE_INICIATIVAS",
+        "descripcion": "Evalúa impacto, esfuerzo y retorno de iniciativas.",
+        "descripcion_detallada": "Herramienta para convertir ideas o iniciativas en estimaciones preliminares de valor. Ayuda a priorizar proyectos antes de invertir recursos, comparando impacto potencial, esfuerzo requerido y retorno esperado.",
+        "precio_fijo": 30000
+      }
+    ],
+    "SERVICIOS_CORTOS_FASE_3_ESTRATEGIA_Y_FUTURO": [
+      {
+        "nombre": "KILL_YOUR_BUSINESS",
+        "descripcion": "Identifica debilidades antes que la competencia.",
+        "descripcion_detallada": "Taller estratégico donde el equipo simula cómo podría ser atacado o reemplazado su propio negocio. Sirve para anticipar riesgos, descubrir vulnerabilidades y generar acciones defensivas o nuevas oportunidades.",
+        "precio_fijo": 25000
+      },
+      {
+        "nombre": "TENDENCIAS_DE_TECNOLOGIA_MERCADO_Y_USUARIO",
+        "descripcion": "Detecta tendencias clave y oportunidades emergentes.",
+        "descripcion_detallada": "Identifica señales tecnológicas, de mercado y de comportamiento de usuario que pueden transformar una industria. Ayuda a convertir tendencias en oportunidades, riesgos estratégicos o nuevas iniciativas.",
+        "precio_fijo": 25000
+      },
+      {
+        "nombre": "FORESIGHT",
+        "descripcion": "Construye escenarios futuros y estrategias anticipatorias.",
+        "descripcion_detallada": "Facilitación estratégica para anticipar futuros posibles, analizar tendencias y preparar decisiones presentes con base en escenarios. Útil para innovación, planeación estratégica y diseño de nuevas oportunidades.",
+        "precio_fijo": 100000
+      },
+      {
+        "nombre": "TALLER_ESTRATEGICO",
+        "descripcion": "Alinea equipos, identifica riesgos y oportunidades.",
+        "descripcion_detallada": "Espacio facilitado para alinear equipos, generar conversación estratégica, priorizar oportunidades y definir próximos pasos. Puede conectarse con ideación, solución creativa de problemas o diseño de iniciativas.",
+        "precio_fijo": 50000
+      }
+    ],
+    "SERVICIOS_INTEGRADOS": [
+      {
+        "nombre": "PLATAFORMA_DE_ADMINISTRACION_EN_INNOVACION",
+        "descripcion": "Gestión end-to-end de retos de innovación con mentoría y seguimiento.",
+        "descripcion_detallada": "Servicio integral para administrar iniciativas o retos de innovación, incluyendo diseño del reto, gestión en plataforma, mentoría, seguimiento y reporte final. Su precio puede depender del alcance, número de proyectos o nivel de acompañamiento.",
+        "precio_fijo": 250000
+      },
+      {
+        "nombre": "DISENO_DE_PRODUCTOS_Y_SERVICIOS",
+        "descripcion": "Validación, diseño y lanzamiento basado en experimentación.",
+        "descripcion_detallada": "Servicio integral para desarrollar nuevos productos o servicios de forma ágil, controlada y enfocada en el cliente. Combina solución creativa de problemas, experimentación, validación de deseabilidad, prototipado y construcción de evidencia para reducir riesgo antes de escalar.",
+        "precio_min": 615000,
+        "precio_max": 1030000
+      },
+      {
+        "nombre": "EVENTOS_DE_INNOVACION",
+        "descripcion": "Experiencias para inspirar, idear y accionar con equipos.",
+        "descripcion_detallada": "Eventos diseñados para incentivar la innovación, cambiar mindset y entregar herramientas prácticas a equipos. Pueden adaptarse por tamaño, duración y número de personas.",
+        "precio_min": 15000,
+        "precio_max": 150000,
+        "modalidades": [
+          {
+            "nombre": "EVENTO_CHICO",
+            "precio": 15000,
+            "descripcion": "Evento de 4 horas para aproximadamente 25 personas."
+          },
+          {
+            "nombre": "EVENTO_MEDIANO",
+            "precio": 60000,
+            "descripcion": "Evento de 4 horas para aproximadamente 50 personas."
+          },
+          {
+            "nombre": "EVENTO_GRANDE",
+            "precio": 150000,
+            "descripcion": "Evento de 8 horas para aproximadamente 100 personas."
+          }
+        ]
+      },
+      {
+        "nombre": "SOLUCION_CREATIVA_DE_PROBLEMAS",
+        "descripcion": "Co-creación de soluciones con equipos multidisciplinarios.",
+        "descripcion_detallada": "Proceso estructurado de facilitación para generar un gran volumen de ideas que resuelvan problemas del cliente. Utiliza herramientas de ideación, co-creación y priorización para llegar a soluciones accionables.",
+        "precio_fijo": 150000
+      },
+      {
+        "nombre": "SWAT_TEAM_CELULAS_DE_INNOVACION",
+        "descripcion": "Equipos dedicados a resolver retos reales.",
+        "descripcion_detallada": "Célula de jóvenes talentos capacitados en metodologías del IRIS Startup Lab, dedicada a un reto estratégico de negocio. Durante su estancia, el equipo aplica herramientas de innovación en tiempo real para diseñar, validar y ejecutar soluciones de alto impacto.",
+        "precio_min": 210000,
+        "precio_max": 420000,
+        "subtipos": [
+          {
+            "codigo": "INNOVATION_EXPLORER",
+            "descripcion": "Investigación y detección de oportunidades. Explora usuarios, identifica necesidades y traduce hallazgos en hipótesis de valor."
+          },
+          {
+            "codigo": "PROTOTYPE_BUILDER",
+            "descripcion": "Desarrollo y validación de prototipos. Convierte ideas en soluciones tangibles mediante experimentos rápidos, pruebas de usuario y validación de propuestas."
+          }
+        ]
+      },
+      {
+        "nombre": "CAMPAMENTOS_DE_INNOVACION",
+        "descripcion": "Programa intensivo basado en metodologías de innovación.",
+        "descripcion_detallada": "Experiencia de varias semanas para generar proyectos de innovación basados en metodologías de facilitación, solución creativa de problemas y experimentación ágil.",
+        "precio_fijo": 250000
+      },
+      {
+        "nombre": "COLLABORATORY",
+        "descripcion": "Co-creación de soluciones entre empresas.",
+        "descripcion_detallada": "Servicio en el que clientes invitan a otra empresa o aliado a co-crear soluciones de forma conjunta. El proceso involucra meet & greet, co-creación creativa e implementación de proyectos colaborativos.",
+        "precio_fijo": 100000
+      },
+      {
+        "nombre": "VINCULACION_UNIVERSITARIA",
+        "descripcion": "Innovación abierta con universidades.",
+        "descripcion_detallada": "Experiencia para que directivos evalúen talento mediante desempeño práctico, colaborando con universidades para investigar, prototipar y validar soluciones.",
+        "precio_fijo": 100000
+      }
+    ]
+  },
+  "paquetes_anuales": [
+    {
+      "nombre": "OPCION_1",
+      "valor_servicios": 1250000,
+      "precio_final": 1000000,
+      "ahorro_porcentaje": 20
+    },
+    {
+      "nombre": "OPCION_2",
+      "valor_servicios": 2000000,
+      "precio_final": 1500000,
+      "ahorro_porcentaje": 25
+    },
+    {
+      "nombre": "OPCION_3",
+      "valor_servicios": 5000000,
+      "precio_final": 3500000,
+      "ahorro_porcentaje": 30
+    }
+  ],
+  "metadata": {
+    "moneda": "MXN",
+    "contacto": "irisstartuplab@elektra.com.mx",
+    "enfoque": [
+      "innovacion",
+      "experimentacion",
+      "validacion",
+      "data-driven"
+    ],
+    "propuesta_valor_general": "generar valor rapido (quick wins) y escalamiento basado en evidencia"
+  }
+}

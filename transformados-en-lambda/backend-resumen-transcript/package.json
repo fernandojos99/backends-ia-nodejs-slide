@@ -1,0 +1,24 @@
+{
+  "name": "backend-transcript",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.105.3",
+    "axios": "^1.16.0",
+    "dotenv": "^17.4.2",
+    "express": "^4.18.2",
+    "mammoth": "^1.12.0",
+    "multer": "^2.1.1",
+    "openai": "^4.47.1",
+    "serverless-http": "^4.0.0",
+    "ws": "^8.20.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
