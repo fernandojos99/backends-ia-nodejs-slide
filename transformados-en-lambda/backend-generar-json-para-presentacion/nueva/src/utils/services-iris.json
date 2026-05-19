@@ -1,0 +1,683 @@
+{
+  "servicios": {
+    "EXPERIMENTOS": [
+      {
+        "nombre": "PROBLEM_SOLUTION_FIT_CAMPO",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Obtenemos información del usuario ideal mediante encuestas, entrevistas presenciales y visitas a eventos de la industria. Se definen perfiles de usuarios y se priorizan sus necesidades por importancia, satisfacción y valor.",
+        "objetivo": "Validar de forma rápida y económica las necesidades reales del cliente, priorizando problemas con mayor valor económico y reduciendo el riesgo de desarrollar sin un interés real.",
+        "entregables": "Matriz de oportunidades detectadas y su nivel de prioridad, perfiles reales de usuarios con sus necesidades, e insights preliminares de clientes y sus deseos.",
+        "precio_fijo": 100000.0,
+        "horas_totales": 54.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "PROBLEM_SOLUTION_FIT_ENCUESTA_ENVIADA_DIGITAL",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Obtención de respuestas de personas reales sobre problemas específicos, dolores y soluciones actuales mediante encuestas digitales enviadas a segmentos objetivo.",
+        "objetivo": "Descubrir o validar información específica sobre personas con ciertas características (ubicación, ingresos, edad) para priorizar problemas y soluciones con mayor valor.",
+        "entregables": "Análisis cuantitativo de respuestas, perfiles de usuario validados y matriz de necesidades priorizadas.",
+        "precio_fijo": 50000.0,
+        "horas_totales": 8.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "EXPO_QUEST",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Asistimos a eventos y exposiciones de la industria del cliente para detectar necesidades mediante dinámicas y encuestas aplicadas in situ. Se aplica web scraping y análisis con IA para complementar la información.",
+        "objetivo": "Clarificar y priorizar qué desarrollos solicitar a partir de necesidades reales detectadas en campo, reduciendo el riesgo de invertir en algo que nadie usa.",
+        "entregables": "Dashboard de insights con datos extraídos, perfiles reales y usuarios sintéticos con sus necesidades, y matriz de oportunidades priorizadas.",
+        "precio_fijo": 100000.0,
+        "horas_totales": 54.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "LANDING_PAGE",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Diseñamos y desarrollamos sitios web sencillos (landing pages) con marca blanca para probar propuestas de valor, integrando herramientas de medición para capturar datos de navegación y registros.",
+        "objetivo": "Validar interés real mediante landing pages enfocadas en la propuesta de valor y captura de leads, permitiendo probar la comunicación antes del desarrollo completo.",
+        "entregables": "Listado de registros con datos relevantes (solicitudes, cotizaciones), análisis de resultados de navegación con sugerencias y próximos pasos.",
+        "precio_fijo": 50000.0,
+        "horas_totales": 32.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "WAITING_LIST_CON_EJECUCIÓN_EN_EVENTO",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Creamos una lista de espera vinculada a un evento o lanzamiento para medir el interés real de clientes potenciales. Se integra con campañas y eventos para capturar leads y medir indicadores clave.",
+        "objetivo": "Validar la demanda y comunicación de la propuesta de valor generando una base de datos de clientes potenciales para futuras validaciones y lanzamientos.",
+        "entregables": "Base de datos de leads interesados, análisis de métricas de conversión y recomendaciones de próximos pasos.",
+        "precio_fijo": 80000.0,
+        "horas_totales": 64.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "DEMO_DE_SOLUCIÓN_WEBAPP",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Creamos un sitio web funcional (white label) con funcionalidades elaboradas para validar un proceso completo. Se analizan datos y muestras de interés de la funcionalidad en eventos o campañas digitales.",
+        "objetivo": "Validar si la funcionalidad por desarrollar es deseada, permitiendo iterar distintas versiones de un MVP e identificar necesidades y fricciones específicas.",
+        "entregables": "Leads con desglose de características e intereses, análisis de resultados e interacciones con sugerencias y próximos pasos.",
+        "precio_fijo": 150000.0,
+        "horas_totales": 64.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "ANÁLISIS_DE_SITIO",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Evaluamos cómo el usuario entiende y navega un sitio o sistema, diseñando preguntas y retos relacionados y reclutando perfiles objetivo para realizar pruebas de percepción.",
+        "objetivo": "Descubrir si el sitio comunica correctamente los productos y la propuesta de valor, detectando fricciones que reducen conversiones y provocan abandonos.",
+        "entregables": "Análisis de resultados con lista de accionables particulares y referencias basadas en las mejores prácticas de la industria.",
+        "precio_fijo": 80000.0,
+        "horas_totales": 32.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "ANÁLISIS_DE_MARCA",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Analizamos cómo la marca del cliente es percibida por su segmento objetivo, diseñando preguntas de percepción y reclutando perfiles objetivo para realizar pruebas.",
+        "objetivo": "Detectar qué productos y servicios se relacionan con la marca y si ésta genera confianza y atractivo en el segmento, aumentando la percepción de marca e ingresos potenciales.",
+        "entregables": "Análisis de percepción de marca con accionables y referencias basadas en las mejores prácticas de la industria.",
+        "precio_fijo": 100000.0,
+        "horas_totales": 32.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "MISTERY_SHOPPER",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Vivimos la propuesta de valor de los competidores mediante mystery shopper para mapear el journey completo del cliente, identificando features diferenciadores y fricciones clave.",
+        "objetivo": "Descubrir los servicios diferenciadores de la competencia y evidenciar deficiencias en el journey del usuario para cumplir con el estándar esperado por el cliente final.",
+        "entregables": "Mapa de experiencia del cliente por competidor con accionables y matriz de diferenciadores y features por competidor.",
+        "precio_fijo": 80000.0,
+        "horas_totales": 36.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "TESTEO_DE_CHATBOTS",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Evaluamos la capacidad funcional y conversacional de chatbots u herramientas digitales, generando una rúbrica de evaluación basada en competidores y ejecutando pruebas controladas con métricas de transaccionalidad, humanización y eficacia.",
+        "objetivo": "Identificar fortalezas y limitaciones reales del producto para acelerar decisiones de mejora y evolución tecnológica comparando frente a estándares del mercado.",
+        "entregables": "Diagnóstico de capacidades de la herramienta y reporte de oportunidades de mejora priorizadas por quick wins.",
+        "precio_fijo": 100000.0,
+        "horas_totales": 80.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "WILLINGNESS_TO_PAY",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Medimos la disposición a pagar del cliente por la propuesta de valor probando configuraciones de precios y beneficios. Contactamos directamente a los segmentos de clientes para validar método preferido de adquisición.",
+        "objetivo": "Priorizar funcionalidades que ofrecen mayor retorno económico, permitir mayor precisión en el pricing y definir la configuración de producto más deseable.",
+        "entregables": "Propuesta de pricing según disposición a pagar, estrategia de pricing según mercado y análisis de estrategias de pricing con oportunidades de monetización.",
+        "precio_fijo": 150000.0,
+        "horas_totales": 90.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "KANO",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Aplicamos el modelo KANO para clasificar y priorizar funcionalidades según su impacto en la satisfacción del cliente, diseñando instrumentos de evaluación de valor y deseabilidad y analizando resultados por segmento.",
+        "objetivo": "Identificar qué funcionalidades son realmente valoradas por el cliente para desarrollar lo que genera mayor retorno económico y reducir inversión en funcionalidades de bajo impacto.",
+        "entregables": "Matriz de priorización de features y reporte de configuraciones de precio y beneficios con mayor disposición a pagar.",
+        "precio_fijo": 50000.0,
+        "horas_totales": 24.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "PRUEBA_DE_CANALES",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Diseñamos y probamos distintos modelos de relación con el cliente a través de diferentes canales (chatbot, email, WhatsApp, llamada, etc.), evaluando rendimiento e interacción por canal.",
+        "objetivo": "Reducir esfuerzos en canales que no generan valor ni uso real, mejorando la percepción del servicio y la experiencia de atención al cliente.",
+        "entregables": "Análisis de desempeño por canal de contacto y recomendaciones accionables para optimizar la relación con el cliente.",
+        "precio_fijo": "Por definir",
+        "horas_totales": 0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "ANALISIS_DE_COMPETENCIA_UXUI",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Identificamos las mejores prácticas de UX/UI de la competencia recopilando pantallas, funciones, tiempos y clics. Evaluamos flujos clave, interacciones y arquitectura visual para mapear fortalezas y oportunidades.",
+        "objetivo": "Definir qué diseños y funciones adoptar, optimizar o descartar, ahorrando tiempo en diseño, planeación y toma de decisiones con criterios basados en evidencia.",
+        "entregables": "Matriz comparativa de funcionalidades entre el cliente y la competencia, y guía accionable con referencias visuales por proceso.",
+        "precio_fijo": 200000.0,
+        "horas_totales": 160.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "BEST_JOURNEY",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Diseñamos el mejor proceso posible para la funcionalidad deseada basándonos en las mejores prácticas de la industria, realizando mystery shoppers, contabilizando pantallas, clics, tiempos y pasos por cada competidor.",
+        "objetivo": "Estructurar lo mejor de cada competidor en el flujo más eficiente e intuitivo, detectando errores de usabilidad antes de desarrollar y evitando rediseños futuros.",
+        "entregables": "Flujo integrado con los mejores elementos de cada competidor y lista de requisitos con ejemplos visuales por pantalla para implementación.",
+        "precio_fijo": 200000.0,
+        "horas_totales": 160.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "CODISEÑO_DE_SOLUCIONES_CON_CLIENTE",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Diseñamos en conjunto con clientes y usuarios el journey del producto, desarrollando funcionalidades priorizadas (KANO) y los wireframes de pantallas y flujos en sesiones de codiseño.",
+        "objetivo": "Validar deseabilidad antes de construir, priorizar desarrollos basados en funcionalidades deseadas y reducir retrabajo con mayor velocidad de decisión.",
+        "entregables": "Journey en etapas creadas por el cliente, flujo deseado con pantallas prototipadas y listado de funcionalidades deseadas y priorizadas.",
+        "precio_fijo": 75000.0,
+        "horas_totales": 80.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "DISEÑO_FLUJOS_LÓGICOS_FIGMA",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Diseñamos los flujos pantalla por pantalla del sistema requerido en FIGMA, considerando las dependencias técnicas y lógicas para enviar directamente a desarrollo.",
+        "objetivo": "Ahorrar tiempo de diseño, permitir probar el diseño con usuarios para realizar ajustes previos y facilitar el entendimiento del desarrollo al incluir la lógica del proceso.",
+        "entregables": "Archivo de FIGMA con el desglose completo del diseño, cada pantalla con sus interacciones, caminos y dependencias lógicas.",
+        "precio_fijo": 100000.0,
+        "horas_totales": 160.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "PRUEBAS_DE_USABILIDAD_POR_FUNCIONALIDAD",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Validamos si los diseños son entendibles y fácilmente navegables por los clientes ideales, detectando fricciones, sugerencias y preferencias entre alternativas A/B mediante heatmaps, votaciones y encuestas.",
+        "objetivo": "Detectar errores puntuales de usabilidad antes de desarrollar, evitar rediseños futuros y encontrar preferencias del cliente para tomar decisiones validadas.",
+        "entregables": "Matriz de accionables priorizados por cada proceso o flujo probado y pantallas comparativas por cada accionable usando el estándar de la competencia.",
+        "precio_fijo": 100000.0,
+        "horas_totales": 80.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "COLLABORATORY",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Identificamos aliados potenciales para las iniciativas y objetivos de negocio del cliente. Se realiza scouting de empresas, se diseña un evento a la medida para presentar a directores y se da seguimiento a los proyectos establecidos.",
+        "objetivo": "Fomentar la colaboración entre áreas internas y externas, complementar la visión estratégica de negocio y tercerizar la coordinación y seguimiento de proyectos transversales.",
+        "entregables": "Recopilación de iniciativas generadas, proyectos transversales de beneficio mutuo y seguimiento con administrador de proyecto dedicado.",
+        "precio_fijo": 150000.0,
+        "horas_totales": 70.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "INNOVACION_ABIERTA_CON_ESCUELA",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Trabajamos con universidades (Tec de Monterrey, IPN, etc.) para investigar, prototipar y validar en cantidad. Se define un reto o necesidad, se realiza un brief con la universidad y se da seguimiento hasta la presentación final.",
+        "objetivo": "Obtener la perspectiva de un público joven y sin sesgos, generar ideas en masa fuera de lo convencional y delegar trabajos de investigación y prototipado a precio accesible.",
+        "entregables": "Grupo de propuestas con investigación, justificación, prototipo y pruebas de validación, y listado de categorías de propuestas y funcionalidades detectadas.",
+        "precio_fijo": 100000.0,
+        "horas_totales": 32.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "INNOVACION_ABIERTA_CON_EMPRESA",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Invitamos a otra empresa a co-crear soluciones de forma conjunta mediante un proceso que involucra etapas de meet & greet, co-creación creativa e implementación de proyectos colaborativos.",
+        "objetivo": "Fomentar la colaboración inter-empresarial, complementar la visión estratégica de negocio y generar proyectos de beneficio mutuo con perspectivas y capacidades complementarias.",
+        "entregables": "Propuestas co-creadas con la empresa aliada, proyectos colaborativos definidos y seguimiento con administrador de proyecto dedicado.",
+        "precio_fijo": 150000.0,
+        "horas_totales": 100.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "EXPERIENCIAS_IRIS",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Diseñamos e implementamos experiencias que conectan marcas con audiencias de forma memorable. Se definen dinámicas, contenidos y espacios alineados a los objetivos, y se analiza la data para generar insights accionables.",
+        "objetivo": "Descubrir necesidades, dolores y motivaciones de audiencias a través de experiencias reales, fortaleciendo la relación con las marcas y el posicionamiento alineado a los valores del negocio.",
+        "entregables": "Insights generados desde experiencia real listos para accionar en estrategia, comunicación o producto, y documentación de aprendizajes y oportunidades detectadas.",
+        "precio_fijo": 100000.0,
+        "horas_totales": 120.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "TALLERES_Y_EVENTOS",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Impartimos talleres de tecnología, tendencias y metodologías de innovación. Brindamos espacios para eventos externos y sesiones de networking guiadas, habilitados a la medida.",
+        "objetivo": "Integrar al equipo en sesiones de networking guiadas, aumentar habilidades con talleres prácticos de nuevas tendencias y metodologías, incentivando la innovación y un cambio de mindset.",
+        "entregables": "Sesiones de taller diseñadas a la medida, material de capacitación y herramientas prácticas aplicables en el día a día.",
+        "precio_fijo": 100000.0,
+        "horas_totales": 100.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "SOLUCION_CREATIVA_DE_PROBLEMAS",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Mediante un proceso estructurado de facilitación se genera un gran volumen de ideas que buscan resolver el problema del cliente. Se utilizan distintas herramientas de ideación y sesiones con stakeholders del proyecto.",
+        "objetivo": "Buscar la mejor forma de resolver los problemas del cliente, aumentando la adopción de soluciones debido a la co-creación entre partes y detectando áreas de mejora para la generación de ideas.",
+        "entregables": "Listado de ideas priorizadas, journey de solución diseñado con el cliente y recomendaciones de implementación accionables.",
+        "precio_fijo": 150000.0,
+        "horas_totales": 152.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "PITCH_A_MENTORES",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Sesión de presentación de proyectos e iniciativas de innovación ante un panel de mentores expertos que retroalimentan y validan la dirección del proyecto.",
+        "objetivo": "Obtener retroalimentación estratégica de mentores experimentados para fortalecer la propuesta, validar supuestos y alinear la dirección del proyecto antes de invertir más recursos.",
+        "entregables": "Retroalimentación estructurada del panel de mentores, observaciones clave y recomendaciones de ajuste para el proyecto.",
+        "precio_fijo": 50000.0,
+        "horas_totales": 16.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "DIAGNÓSTICO_DE_CULTURA",
+        "categoria": "EXPERIMENTOS",
+        "descripcion": "Evaluamos el estado actual de la cultura de innovación dentro de la organización del cliente, identificando fortalezas, barreras y áreas de oportunidad para fomentar un mindset innovador.",
+        "objetivo": "Conocer el nivel de madurez en innovación del equipo para diseñar estrategias que impulsen la creatividad, colaboración y adopción de nuevas metodologías.",
+        "entregables": "Diagnóstico del estado actual de cultura de innovación, identificación de barreras y fortalezas, y recomendaciones de acción para mejorar la cultura organizacional.",
+        "precio_fijo": "Por definir",
+        "horas_totales": 20.0,
+        "modalidades": [],
+        "subtipos": []
+      }
+   
+   
+    ],
+    "PORTAFOLIODATA": [
+      {
+        "nombre": "ANÁLISIS_DESCRIPTIVO",
+        "categoria": "PORTAFOLIODATA",
+        "descripcion": "Realizamos análisis de datos existentes del cliente para identificar patrones, tendencias y comportamientos clave mediante técnicas de análisis descriptivo y visualización de información.",
+        "objetivo": "Generar claridad sobre el estado actual del negocio a partir de datos, facilitando la toma de decisiones informadas y la identificación de oportunidades de mejora.",
+        "entregables": "Dashboard de insights con visualización de datos, reporte de hallazgos clave y recomendaciones basadas en el análisis de la información.",
+        "precio_fijo": 50000.0,
+        "horas_totales": 58.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "ANÁLISIS_PRESCRIPTIVOPREDICTIVO",
+        "categoria": "PORTAFOLIODATA",
+        "descripcion": "Aplicamos modelos de análisis avanzado (predictivo y prescriptivo) para anticipar comportamientos futuros y recomendar acciones óptimas basadas en datos históricos del cliente.",
+        "objetivo": "Transformar datos en predicciones accionables que permitan anticipar escenarios, optimizar procesos y tomar decisiones estratégicas basadas en evidencia cuantitativa.",
+        "entregables": "Modelos predictivos calibrados, escenarios proyectados con probabilidades y recomendaciones prescriptivas accionables para la toma de decisiones.",
+        "precio_fijo": 120000.0,
+        "horas_totales": 144.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "GENERACIÓN_AUMENTADA_POR_RECUPERACIÓN_RAG",
+        "categoria": "PORTAFOLIODATA",
+        "descripcion": "Desarrollamos sistemas de inteligencia artificial basados en RAG (Retrieval-Augmented Generation) que combinan búsqueda de información con generación de respuestas contextualizadas a partir de documentos del cliente.",
+        "objetivo": "Permitir que los equipos consulten y obtengan respuestas precisas de grandes volúmenes de documentación interna, agilizando procesos de búsqueda y reduciendo tiempos de investigación.",
+        "entregables": "Sistema RAG funcional configurado con la documentación del cliente, interfaz de consulta y reporte de precisión y rendimiento del sistema.",
+        "precio_fijo": 200000.0,
+        "horas_totales": 240.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "ETL_ELT_PIPELINE_AUTOMATIZACIONES",
+        "categoria": "PORTAFOLIODATA",
+        "descripcion": "Diseñamos y construimos pipelines automatizados de extracción, transformación y carga de datos (ETL/ELT) para integrar múltiples fuentes de información del cliente.",
+        "objetivo": "Automatizar el flujo de datos para eliminar procesos manuales, reducir errores y garantizar información actualizada y confiable para la toma de decisiones.",
+        "entregables": "Pipeline automatizado funcional, documentación técnica del proceso y dashboard de monitoreo del flujo de datos.",
+        "precio_fijo": 160000.0,
+        "horas_totales": 192.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "WEB_SCRAPING",
+        "categoria": "PORTAFOLIODATA",
+        "descripcion": "Obtención automatizada de datos de sitios web aplicando técnicas de web scraping e inteligencia artificial para recopilar información relevante del mercado, competencia o industria.",
+        "objetivo": "Obtener datos estructurados de fuentes públicas de manera automatizada para alimentar análisis de mercado, benchmarks y toma de decisiones basada en información actualizada.",
+        "entregables": "Base de datos estructurada con la información extraída, dashboard de insights y reporte de hallazgos clave derivados del scraping.",
+        "precio_fijo": 100000.0,
+        "horas_totales": 120.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "USUARIOS_SINTÉTICOS",
+        "categoria": "PORTAFOLIODATA",
+        "descripcion": "Generamos perfiles de usuarios sintéticos con IA a partir de datos reales, limpiando y analizando la data para crear réplicas estadísticas de los segmentos del cliente.",
+        "objetivo": "Ampliar la base de investigación cuando los datos reales son limitados, permitiendo probar hipótesis y validar escenarios con perfiles representativos sin comprometer datos personales.",
+        "entregables": "Perfiles de usuarios sintéticos con sus respectivas necesidades y características, y análisis comparativo con perfiles reales.",
+        "precio_fijo": 200000.0,
+        "horas_totales": 240.0,
+        "modalidades": [],
+        "subtipos": []
+      }
+    ],
+    "MODELOS_DE_NEGOCIO": [
+      {
+        "nombre": "DIMENSIONAMIENTO",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Estimamos el tamaño de oportunidad de una iniciativa definiendo TAM/SAM/SOM, segmentando el mercado y utilizando datos de mercado, benchmarks y fuentes públicas para calcular volumen potencial.",
+        "objetivo": "Proporcionar visibilidad clara del tamaño de oportunidad antes de invertir, enfocando en segmentos de mayor valor y reduciendo sobreestimaciones o sesgos.",
+        "entregables": "Tamaño de mercado (TAM/SAM/SOM), modelo de dimensionamiento por segmento, supuestos documentados y estimación de volumen de negocio potencial.",
+        "precio_fijo": 120088.0,
+        "horas_totales": 160.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "CASO_DE_NEGOCIO",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Construimos el caso de negocio integral (estratégico + financiero), integrando oportunidad de mercado, modelo de negocio, proyecciones financieras y evaluación de viabilidad, riesgos y escenarios.",
+        "objetivo": "Generar una recomendación clara GO/NO GO para la toma de decisión, con sustento integral que alinee áreas de negocio, finanzas y dirección, reduciendo incertidumbre.",
+        "entregables": "Documento de Business Case completo, escenarios (optimista/base/realista), proyecciones financieras estructuradas y recomendación ejecutiva.",
+        "precio_fijo": 117145.6,
+        "horas_totales": 160.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "CALCULADORA_DE_INICIATIVAS",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Estimamos de forma rápida el potencial económico preliminar de una iniciativa, traduciendo ideas en números iniciales (ingresos, volumen, ticket, frecuencia) mediante fórmulas estandarizadas.",
+        "objetivo": "Reducir tiempo en etapas tempranas con una evaluación rápida sin necesidad de modelos complejos, permitiendo la priorización ágil de iniciativas.",
+        "entregables": "Modelo simplificado de estimación de ingresos, escenarios simples y ranking preliminar de iniciativas por potencial económico.",
+        "precio_fijo": 58572.8,
+        "horas_totales": 80.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "DIMENSIONAMIENTO_DE_INICIATIVAS",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Estimamos el tamaño de oportunidad de una iniciativa específica dentro de un mercado, segmentando por tipo de cliente, industria y geografía, y calculando volumen potencial.",
+        "objetivo": "Definir el tamaño real de la oportunidad a atacar con visibilidad clara antes de invertir, proporcionando una base sólida para business case y priorización.",
+        "entregables": "Tamaño de mercado (TAM/SAM/SOM), supuestos documentados y justificados, modelo de dimensionamiento por segmento y estimación de volumen de negocio.",
+        "precio_fijo": 73576.0,
+        "horas_totales": 80.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "DIMENSIONAMIENTO_DE_NEGOCIO",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Cuantificamos el potencial económico del negocio con modelos financieros, construyendo el business case integral (ingresos, costos, inversión) y evaluando unit economics (CAC, LTV, payback) con escenarios.",
+        "objetivo": "Dar claridad del potencial y rentabilidad del negocio con decisiones basadas en datos financieros, reduciendo riesgo antes de invertir y priorizando iniciativas de mayor impacto (ROI).",
+        "entregables": "Modelo financiero en Excel editable, escenarios de negocio comparativos (optimista/base/realista) y business case ejecutivo en presentación.",
+        "precio_fijo": 70760.8,
+        "horas_totales": 64.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "TREND_SCOUTING_FORESIGHT",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Identificamos tendencias emergentes (tecnológicas, de consumo, regulatorias y de negocio), monitoreando tendencias globales y locales, evaluando impacto, madurez y aplicabilidad al negocio.",
+        "objetivo": "Anticipar oportunidades y riesgos antes que el mercado, generando ventaja competitiva e inspiración para nuevos productos, servicios o modelos de negocio.",
+        "entregables": "Reporte de tendencias priorizadas, implicaciones para el negocio/industria, insights estratégicos y recomendaciones de acción o exploración.",
+        "precio_fijo": 58280.0,
+        "horas_totales": 32.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "BENCHMARK_COMPETITIVO",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Analizamos competidores directos e indirectos (oferta, modelo, pricing, experiencia), construyendo matrices comparativas y detectando diferenciadores clave y brechas competitivas.",
+        "objetivo": "Reducir incertidumbre en el diseño de iniciativas, acelerar decisiones basándose en lo que ya funciona e identificar diferenciadores competitivos claros.",
+        "entregables": "Matriz comparativa de competidores, insights estratégicos accionables, análisis de fortalezas y debilidades, y recomendaciones de posicionamiento y mejora.",
+        "precio_fijo": 37452.0,
+        "horas_totales": 24.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "ANÁLISIS_DE_ENTORNO",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Analizamos factores externos que impactan el negocio aplicando frameworks como PESTEL, recopilando información de fuentes públicas, regulatorias y de mercado para priorizar riesgos y oportunidades.",
+        "objetivo": "Anticipar riesgos y cambios regulatorios, mejorar la toma de decisiones estratégicas en contextos complejos e identificar oportunidades derivadas del entorno.",
+        "entregables": "Análisis estructurado del entorno (PESTEL), mapa de riesgos y oportunidades, implicaciones estratégicas y recomendaciones de acción o mitigación.",
+        "precio_fijo": 19984.0,
+        "horas_totales": 24.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "BUSINESS_MODEL_DESING",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Diseñamos modelos de negocio completos utilizando frameworks como Business Model Canvas / Lean Canvas, definiendo propuesta de valor, segmentos, fuentes de ingreso, estructura de costos y canales.",
+        "objetivo": "Brindar claridad estratégica del negocio desde el inicio, acelerando la definición de nuevas iniciativas y proporcionando una base sólida para dimensionamiento y ejecución.",
+        "entregables": "Business Model Canvas completo, estructura de ingresos y costos, definición de propuesta de valor y modelo listo para dimensionamiento y validación.",
+        "precio_fijo": 41624.0,
+        "horas_totales": 64.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "VALIDACIÓN_DE_UNIT_ECONOMICS",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Definimos la rentabilidad por cliente/transacción/unidad de negocio, modelando CAC vs LTV, calculando costos unitarios y analizando margen por cliente y punto de equilibrio.",
+        "objetivo": "Dar claridad sobre la rentabilidad real del negocio, identificando modelos sostenibles vs no viables y optimizando ingresos y costos por cliente como base para escalar.",
+        "entregables": "Modelo de unit economics (CAC, LTV, margen), análisis de rentabilidad y punto de equilibrio, estructura de ingresos por cliente y drivers clave de optimización.",
+        "precio_fijo": 34968.0,
+        "horas_totales": 48.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "OPTIMIZACIÓN_DE_NEGOCIOS_EXISTENTES",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Analizamos negocios actuales para identificar oportunidades de mejora en ingresos, costos y eficiencia, diagnosticando el modelo, operación y desempeño actual para rediseñar componentes clave.",
+        "objetivo": "Incrementar directamente ingresos y rentabilidad, aprovechando activos y capacidades existentes, identificando quick wins y oportunidades de alto impacto.",
+        "entregables": "Diagnóstico del negocio actual, propuestas de nuevas fuentes de ingreso, oportunidades de mejora y plan de iniciativas priorizadas (quick wins + estratégicas).",
+        "precio_fijo": 29968.0,
+        "horas_totales": 48.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "ADVANCED_CUSTOMER_PREFERENCES",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Diseñamos estudios avanzados (Conjoint, MaxDiff, TURF) para entender qué valora realmente el cliente y cómo decide comprar, simulando escenarios de mercado para maximizar adopción y revenue.",
+        "objetivo": "Optimizar pricing con disposición a pagar real, incrementar conversión por mejor fit producto-mercado y priorizar features que sí se deben construir.",
+        "entregables": "Modelo de preferencias del cliente, simulador de producto/pricing, ranking de atributos (MaxDiff) y segmentación por preferencias.",
+        "precio_fijo": 13312.0,
+        "horas_totales": 32.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "WEB_TRAFFIC_ANALYSIS",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Analizamos el comportamiento del tráfico digital del cliente, descubriendo los principales canales de llegada, identificando liderazgo en el mercado y proponiendo accionables para mejorar el funnel.",
+        "objetivo": "Optimizar canales digitales con demográficos reales propios y de la competencia, proporcionando una fuente sólida para decisiones de marketing y comunicación.",
+        "entregables": "Reporte de analítica de canales digitales, análisis de insights por competidor/canal, demografía de visitantes y recomendaciones estratégicas.",
+        "precio_fijo": 14354.56,
+        "horas_totales": 16.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "DISCUSSION_FORUMS",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Validamos hipótesis de negocio dentro de conversaciones reales de clientes objetivo en foros públicos y privados, estructurando conversaciones por temas en análisis cuantitativo y cualitativo.",
+        "objetivo": "Escuchar lo que realmente le importa al cliente, generando señales predictivas de tracción y desmintiendo supuestos de negocio para aterrizar precios, casos de uso y JTBD.",
+        "entregables": "Análisis cuantitativo y cualitativo de foros, insights accionables para el modelo de negocio y conversaciones reales desde la voz del cliente.",
+        "precio_fijo": 21656.0,
+        "horas_totales": 16.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "GOTOMARKET_GTM",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Diseñamos la estrategia de lanzamiento y salida al mercado, definiendo segmentos objetivo, propuesta de valor, canales de adquisición y estrategia de crecimiento (adquisición, activación, retención).",
+        "objetivo": "Acelerar el lanzamiento al mercado con mayor probabilidad de adopción y tracción inicial, optimizando recursos comerciales y de marketing.",
+        "entregables": "Estrategia Go-To-Market completa, plan de crecimiento, definición de segmentos y propuesta de valor, y mapa de alianzas estratégicas.",
+        "precio_fijo": 26624.0,
+        "horas_totales": 64.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "REVERSE_ENGINEERING_DE_MODELOS_DE_NEGOCIO",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Descomponemos modelos de negocio de competidores o referentes para entender cómo generan valor e ingresos, analizando propuesta de valor, pricing, canales, costos y operación.",
+        "objetivo": "Aprendizaje acelerado a partir de modelos exitosos, reducción de riesgo al evitar errores del mercado e inspiración estructurada para nuevas iniciativas o mejoras.",
+        "entregables": "Desglose del modelo de negocio del competidor, insights accionables y aprendizajes clave, drivers de valor y recomendaciones de aplicación al negocio propio.",
+        "precio_fijo": 26640.0,
+        "horas_totales": 40.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "WAR_ROOMS_DE_COMPETENCIA",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Monitoreamos de forma continua a la competencia para identificar movimientos, lanzamientos y cambios estratégicos, analizando en tiempo real el impacto en el negocio y generando alertas.",
+        "objetivo": "Reaccionar rápidamente ante movimientos del mercado, con mayor capacidad de anticipación competitiva y decisiones informadas en tiempo real.",
+        "entregables": "Dashboard de monitoreo competitivo, insights y análisis de impacto, alertas estratégicas en tiempo real y recomendaciones de acción inmediata.",
+        "precio_fijo": 46624.0,
+        "horas_totales": 64.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "BENCHMARK_DE_PRICING_DINÁMICO",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Analizamos y comparamos estrategias de pricing del mercado y competidores, modelando escenarios de precio y evaluando elasticidad y disposición a pagar del cliente.",
+        "objetivo": "Incrementar directamente ingresos y rentabilidad, optimizando el precio según mercado y cliente, con mejor posicionamiento competitivo y mayor control sobre monetización.",
+        "entregables": "Benchmark de precios del mercado, análisis de elasticidad y escenarios, estrategia de pricing recomendada y recomendaciones de monetización.",
+        "precio_fijo": 49920.0,
+        "horas_totales": 40.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "COMERCIAL_BEHAVIORAL_DESIGN",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Diseñamos estrategias de comportamiento enfocadas en revenue, construyendo mecánicas de gamificación, nudges comerciales e incentivos económicos/psicológicos alineados a objetivos de negocio.",
+        "objetivo": "Incrementar conversión, frecuencia de uso y recurrencia, reduciendo churn y mejorando la monetización del usuario existente sin subir CAC.",
+        "entregables": "Diagnóstico del funnel comercial con fugas de ingreso, modelo de impacto esperado, y matriz de sesgos y oportunidades de intervención.",
+        "precio_fijo": 39968.0,
+        "horas_totales": 48.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "EXPANSIÓN_GEOGRÁFICA",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Evaluamos el potencial de nuevos mercados (países, regiones, ciudades), analizando variables de mercado, competencia, regulación y consumo para diseñar la estrategia de entrada.",
+        "objetivo": "Crecimiento del negocio en nuevos mercados con reducción de riesgo en expansión, mejor adaptación al contexto local y optimización de recursos.",
+        "entregables": "Análisis de mercado objetivo, estrategia de entrada por mercado, evaluación de oportunidades y riesgos, y priorización de mercados.",
+        "precio_fijo": 38312.0,
+        "horas_totales": 32.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "BUSINESS_CASE",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Construimos el caso de negocio integral de una iniciativa integrando oportunidad de mercado, modelo de negocio y proyecciones financieras, evaluando viabilidad, riesgos y escenarios.",
+        "objetivo": "Decisiones de inversión con sustento integral, alineación entre áreas y mayor probabilidad de aprobación en comité, con recomendación clara GO/NO GO.",
+        "entregables": "Documento de Business Case completo, escenarios (optimista/base/realista) y proyecciones financieras estructuradas.",
+        "precio_fijo": 24960.0,
+        "horas_totales": 60.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "WILLINGNESS_TO_PAY",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Descubrimos el precio ideal que el cliente está dispuesto a pagar, validando método preferido de adquisición (compra, membresía, leasing) y analizando estrategias de pricing del mercado y competidores.",
+        "objetivo": "Validar cuánto debe valer el producto/servicio, optimizar tiempos de adopción y lograr un correcto posicionamiento de precio en el mercado.",
+        "entregables": "Propuesta de pricing según disposición a pagar, estrategia de pricing según mercado y análisis de oportunidades de monetización.",
+        "precio_fijo": 40442.4,
+        "horas_totales": 48.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "SELLING_CUSTOMER",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Definimos estrategias complementarias a la propuesta de valor para optimizar el ROI, creando incentivos para mantener clientes actuales y atraer nuevos, construyendo un WOM medible y de alto impacto.",
+        "objetivo": "Optimizar ROI, reducir CAC y CLV de forma medible, impulsar el crecimiento de clientes/usuarios y mejorar tiempos de adopción para productos nuevos.",
+        "entregables": "Benchmarking de estrategias acorde al tipo de producto, modelo de growth wheel que genera valor en loop, y estrategia táctica para aumentar CLV y reducir CAC.",
+        "precio_fijo": 34968.0,
+        "horas_totales": 48.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "OMNICHANNEL_BOOSTER",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Validamos el alcance actual del mercado para desarrollar nuevos canales de venta y adquisición, identificando tendencias en canales, validando el modelo de negocio y diseñando estrategia táctica.",
+        "objetivo": "Incrementar ingresos con productos actuales, reducir riesgo al entrar a nuevos canales y lograr diversificación y estabilidad de ventas con mayor penetración.",
+        "entregables": "Blueprint y customer journey de los nuevos canales de venta, estrategia táctica para abordar el canal y caso de negocio dimensionando la oportunidad de expansión.",
+        "precio_fijo": 29968.0,
+        "horas_totales": 48.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "CÉLULA_DE_INNOVACIÓN",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Conformamos un equipo de jóvenes talentos dedicado a la innovación de la unidad de negocio del cliente, entrenándolos con la metodología IRIS y supervisando el avance del proyecto durante 6 meses.",
+        "objetivo": "Crear innovación en un proyecto o área específica sin invertir elementos actuales, con acompañamiento total de Iris Startup Lab a costo mínimo por innovación dedicada.",
+        "entregables": "Proyecto de innovación principal ejecutado por la célula, iniciativas de proyecto adicionales y un equipo dedicado a la innovación del negocio por 6 meses.",
+        "precio_fijo": 39968.0,
+        "horas_totales": 48.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "REGISTRO_DE_MARCA",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Validamos la susceptibilidad de registro de una marca potencial, diagnosticando parámetros ante los sistemas del IMPI y analizando marcas blancas e ideas de marca antes de desarrollar.",
+        "objetivo": "Proteger legalmente la marca ante el IMPI, reducir retrabajo al prever si podrá usarse y asegurar la propiedad de la identidad de marca con una mínima inversión.",
+        "entregables": "Diseño prototipo de marca blanca e identidad visual, dictamen de susceptibilidad de registro y análisis de marca y elementos distintivos.",
+        "precio_fijo": 5328.0,
+        "horas_totales": 8.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "KILL_YOUR_BUSINESS",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Ejercicio estratégico donde se simulan escenarios de ataque al propio modelo de negocio para identificar vulnerabilidades, riesgos y áreas que requieren fortalecimiento.",
+        "objetivo": "Anticipar amenazas y debilidades del negocio desde una perspectiva competitiva, fortaleciendo el modelo antes de que el mercado o la competencia exploten esas vulnerabilidades.",
+        "entregables": "Mapa de vulnerabilidades del negocio, escenarios de riesgo identificados y plan de acción para fortalecer las áreas críticas.",
+        "precio_fijo": 29952.0,
+        "horas_totales": 48.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "VALORACIÓN_EMPRESARIAL",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Estimamos el valor económico de una empresa o unidad de negocio utilizando metodologías de valoración (flujos descontados, múltiplos de mercado, valor en libros) para determinar su valor justo.",
+        "objetivo": "Proporcionar una referencia objetiva del valor del negocio para negociaciones, inversiones, fusiones o adquisiciones, o para la toma de decisiones estratégicas.",
+        "entregables": "Modelo de valoración empresarial, escenarios de valor según metodología y reporte ejecutivo con recomendaciones.",
+        "precio_fijo": 33312.0,
+        "horas_totales": 32.0,
+        "modalidades": [],
+        "subtipos": []
+      },
+      {
+        "nombre": "ESTRATEGIA_DE_SEGMENTACIÓN_COMERCIAL",
+        "categoria": "MODELOS_DE_NEGOCIO",
+        "descripcion": "Construimos un modelo de generación de valor por segmento de cliente, validando segmentos con mejor relación costo-oportunidad e identificando indicadores clave (CAC, CLV, Churn, payback).",
+        "objetivo": "Incrementar ROI optimizando CAPEX y OPEX actuales, con entendimiento completo sobre los segmentos y su valía cuantificada para desarrollar una estrategia comercial enfocada.",
+        "entregables": "Modelo de segmentación comercial, análisis de valor por segmento (CAC, CLV, Churn), y estrategia comercial para atacar los segmentos prioritarios.",
+        "precio_fijo": 29968.0,
+        "horas_totales": 48.0,
+        "modalidades": [],
+        "subtipos": []
+      }
+    ]
+  }
+}
